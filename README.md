@@ -19,7 +19,7 @@
 
 ## 💼 À propos de moi
 
-Diplômée en **Informatique Appliquée à la Gestion des Entreprises (IAGE)** de l'**Université de l'Assomption au Congo (UAC)** et Ingénieure en Informatique, je suis passionnée par la conception de systèmes logiciels de haute qualité et le développement d'applications mobiles et full-stack. Mon expertise s'articule autour de l'écriture d'un code propre, maintenable et testable, en respectant les standards industriels (principes SOLID, Clean Architecture, Design Patterns).
+Diplômée en **Informatique de Gestion et Anglais des Affaires (IGAF)** de l'**Université de l'Assomption au Congo (UAC)** et Ingénieure en Informatique, je suis passionnée par la conception de systèmes logiciels de haute qualité et le développement d'applications mobiles et full-stack. Mon expertise s'articule autour de l'écriture d'un code propre, maintenable et testable, en respectant les standards industriels (principes SOLID, Clean Architecture, Design Patterns).
 
 - 🎓 **Formation :** Informatique Appliquée à la Gestion des Entreprises (IAGE) — Université de l'Assomption au Congo (UAC).
 - 🧠 **Soft Skills & Gestion :** Méthodologies Agile/Scrum, Gestion de projets informatiques et d'entreprise, Résolution de problèmes, Esprit d'équipe.
